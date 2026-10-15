@@ -125,32 +125,34 @@ HR_Attrition_Analytics_System/
 │   ├── raw/
 │   └── processed/
 │
+├── docs/
+|   ├── Analysis_Journal.md
+│   ├── Business_Questions.md
+|   └── Hypothesis.md
+|
+├── excel/
+|   └── HR_Attrition_Analyrics.xlsx
+|    
 ├── notebooks/
 │   ├── 01_Data_Profiling.ipynb
 │   ├── 02_EDA.ipynb
 │   ├── 03_Hypothesis_Testing.ipynb
 │   └── 04_Risk_Scoring.ipynb
 │
-├── sql/
-│   ├── KPI_Queries.sql
-│   ├── Analysis_Queries.sql
-│   └── Views.sql
-│
-├── excel/
-│   └── HR_Attrition_Dashboard.xlsx
-│
 ├── powerbi/
 │   └── HR_Attrition_Dashboard.pbix
+|
+├── sql/
+│   ├── 01_database_setup.sql
+│   ├── 02_analysis_queries.sql
+│   └── 03_views.sql
 │
-├── docs/
-│   ├── Project_Charter.md
-│   ├── Business_Questions.md
-│   ├── Data_Dictionary.md
-│   ├── Hypotheses.md
-│   ├── Analysis_Journal.md
-│   └── Final_Report.md
-│
-└── images/
+└── visuals/
+    ├── excel_dashboard_page1.png
+    ├── excel_dashboard_page2.png
+    ├── powerbi_page1.png
+    └── powerbi_page2.png
+
 ```
 
 ---
